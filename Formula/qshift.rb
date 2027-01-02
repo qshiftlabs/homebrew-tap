@@ -1,28 +1,28 @@
 class Qshift < Formula
   desc "Find quantum-vulnerable and weak cryptography in code, keys and servers"
   homepage "https://qshiftlabs.com"
-  version "0.2.73"
+  version "0.2.74"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/qshiftlabs/qshift/releases/download/v0.2.73/qshift_darwin_arm64.tar.gz"
-      sha256 "249d2d49df6719c8f03d865011e33b48c553c4904a82678cb7dbd53e1a3264cf"
+      url "https://github.com/qshiftlabs/qshift/releases/download/v0.2.74/qshift_darwin_arm64.tar.gz"
+      sha256 "6d8bb5a0379861053033883e0865be1b18552d292965a668d56923c3b11a5996"
     end
     on_intel do
-      url "https://github.com/qshiftlabs/qshift/releases/download/v0.2.73/qshift_darwin_amd64.tar.gz"
-      sha256 "1c2a4ad4d81959d31bb93e1d5ebfd70a65523003dbd01979c9b78d1556fcc3f0"
+      url "https://github.com/qshiftlabs/qshift/releases/download/v0.2.74/qshift_darwin_amd64.tar.gz"
+      sha256 "c7119a6e3831241cc9ab23d72d92d7dffd9633dcbf5fd9b15f0a912191b4271a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/qshiftlabs/qshift/releases/download/v0.2.73/qshift_linux_arm64.tar.gz"
-      sha256 "9dd43e0635d6f44b4c1496ea80e109e4354fdcf23239cb41005f2fab81dff4d7"
+      url "https://github.com/qshiftlabs/qshift/releases/download/v0.2.74/qshift_linux_arm64.tar.gz"
+      sha256 "5837a8420e3305de6f43a5b915fead1a44163f92a5135e7b361845592072a769"
     end
     on_intel do
-      url "https://github.com/qshiftlabs/qshift/releases/download/v0.2.73/qshift_linux_amd64.tar.gz"
-      sha256 "b97e0206b58d4214c57d5617e4140efb0fd47b5ac985b5f0b475e9d0a23f0288"
+      url "https://github.com/qshiftlabs/qshift/releases/download/v0.2.74/qshift_linux_amd64.tar.gz"
+      sha256 "70938dbab49655f55d0460e64df21f7a4995eb77e5f32e1bf3f2b46257f2b75b"
     end
   end
 
